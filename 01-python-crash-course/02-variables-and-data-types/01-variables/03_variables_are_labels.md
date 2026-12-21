@@ -4,4 +4,4 @@ Variables are often described as boxes where you can store values. This idea can
 
 This nuance may seem irrelevant in your first programs, but it is worth knowing as early as possible. At some point you will encounter unexpected behavior from a variable. Knowing exactly how variables work will help you discover what happened in your code.
 
-The best way to understand new programming concepts is to try using them in your own programs. If you get stuck while working on an exercise, try doing something else for a while. If you are still stuck, review the relevant part of the chapter. If you still need help, consult Appendix C.
+The best way to understand new programming concepts is to try using them in your own programs. If you get stuck while working on an exercise, try doing something else for a while. If you are still stuck, review the relevant part of the chapter. If you still need help, review the relevant section of this guide or ask another programmer for assistance.
