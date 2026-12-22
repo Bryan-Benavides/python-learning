@@ -1,0 +1,7 @@
+# What Kind of Comments Should You Write?
+
+The main reason to write comments is to explain what your code is supposed to do and how you make it work. While you are working on a project, you understand how all the pieces fit together. However, when you leave it for a while and come back to it, you may have forgotten the details. You can always study the code and try to guess what each section is supposed to do, but writing good comments saves time by summarizing the general approach in understandable language.
+
+If you want to become a professional programmer or collaborate with other programmers, you will need to write good comments. Most code today is written collaboratively, whether by a group of employees at a company or by a group of people working together on an open source project. Experienced programmers expect to find comments in the code, so it is best to start adding descriptive comments to your programs. Writing clear and concise comments in your code is one of the most beneficial habits you can adopt as a new programmer.
+
+When deciding whether to write a comment, ask yourself whether you had to consider several options before finding a reasonable way to make something work. If you did, leave a comment about the solution. It is much easier to delete extra comments later than to go back and write comments for a program that has too few. From now on, the examples in this guide will include comments to explain some sections of code.

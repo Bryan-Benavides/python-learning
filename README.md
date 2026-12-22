@@ -30,8 +30,7 @@ This guide follows the structure and teachings of **Python Crash Course** by Eri
 |---------|--------|-------|-----------|
 | 01 — Getting Started | ✅ Completed | [View notes](./01-python-crash-course/01-getting-started/01-notes.md) | [View exercises](./01-python-crash-course/01-getting-started/exercises/) |
 | 02 — Variables and Data Types | ⬜ Pending | [View notes](./01-python-crash-course/02-variables-and-data-types/00-introduction.md) | — |
-| 03 — Strings | ⬜ Pending | — | — |
-| 04 — Lists | ⬜ Pending | — | — |
+| 03 — Introducing Lists | ⬜ Pending | [View notes](./01-python-crash-course/03-introducing-lists/00-introduction.md) | — |
 
 > The table is updated as I complete each chapter.
 
