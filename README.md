@@ -29,7 +29,7 @@ This guide follows the structure and teachings of **Python Crash Course** by Eri
 | Chapter | Status | Notes | Exercises |
 |---------|--------|-------|-----------|
 | 01 — Getting Started | ✅ Completed | [View notes](./01-python-crash-course/01-getting-started/01-notes.md) | [View exercises](./01-python-crash-course/01-getting-started/exercises/) |
-| 02 — Variables and Data Types | ⬜ Pending | [View notes](./01-python-crash-course/02-variables-and-data-types/00-introduction.md) | — |
+| 02 — Variables and Data Types | ✅ Completed | [View notes](./01-python-crash-course/02-variables-and-data-types/00-introduction.md) | [Variables](./01-python-crash-course/02-variables-and-data-types/01-variables/exercises/) · [Strings](./01-python-crash-course/02-variables-and-data-types/02-strings/exercises/) · [Numbers](./01-python-crash-course/02-variables-and-data-types/03-numbers/exercises/) · [Comments](./01-python-crash-course/02-variables-and-data-types/04-comments/exercises/) |
 | 03 — Introducing Lists | ⬜ Pending | [View notes](./01-python-crash-course/03-introducing-lists/00-introduction.md) | — |
 
 > The table is updated as I complete each chapter.
@@ -46,11 +46,18 @@ python-learning/
 │   │   ├── 01-notes.md
 │   │   ├── 01_hello_world.py
 │   │   └── exercises/                   # My solutions to book challenges
-│   ├── 02-variables/
-│   └── ...
+│   ├── 02-variables-and-data-types/
+│   │   ├── 00-introduction.md
+│   │   ├── 01-variables/                # intro + theory .md + code .py + exercises/
+│   │   ├── 02-strings/
+│   │   ├── 03-numbers/
+│   │   ├── 04-comments/
+│   │   └── 05-zen-of-python/
+│   └── 03-introducing-lists/
+│       ├── 00-introduction.md
+│       └── 01-what-is-a-list/           # code placeholders; more content pending
 ├── projects/                            # My own projects (separate from the book)
 │   └── README.md
-└── resources/                           # Links, cheatsheets, and extra references (optional)
 ```
 
 ## How to use this repository
@@ -65,9 +72,9 @@ python ruta/al/archivo.py
 
 ### Navigate chapters
 Each chapter folder under `01-python-crash-course/` contains:
-- `01-notes.md` — My personal notes rewritten in my own words
-- `01_hello_world.py` — Code examples
-- `exercises/` — My solutions to the book's challenges
+- `00-introduction.md` — Chapter introduction
+- Topic folders (e.g., `01-variables/`, `02-strings/`) with their own intro, theory `.md`, documented `.py`, and `exercises/` folder
+- Chapter 1 uses a single-topic layout: `01-notes.md`, `01_hello_world.py`, and `exercises/`
 
 ## License
 

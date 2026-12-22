@@ -15,22 +15,46 @@ python-learning/
     │   ├── 01-notes.md
     │   ├── 01_hello_world.py
     │   └── exercises/
-    └── 02-variables-and-data-types/
-        ├── 00-introduction.md           # Chapter intro (outside subtopic folders)
-        ├── 01-variables/
-        │   ├── 00-introduction-variables.md   # Subtopic intro
-        │   ├── 01_naming_and_using_variables.md   # Theory (.md)
-        │   ├── 01_naming_and_using_variables.py   # Documented code (.py)
-        │   ├── 02_avoiding_name_errors.py         # Placeholder .py (empty until content added)
-        │   └── 03_variables_are_labels.py         # Placeholder .py (empty until content added)
-        └── 02-strings/                    # Strings subtopic (renamed from 02-cadenas/)
-            ├── 00-introduction-strings.md
-            ├── 01_change_case.md + .py
-            ├── 02_variables_in_strings.md + .py
-            ├── 03_tabs_newlines.md + .py
-            ├── 04_remove_whitespace.md + .py
-            ├── 05_remove_prefixes.md + .py
-            └── 06_avoid_syntax_errors.md + .py
+    ├── 02-variables-and-data-types/
+    │   ├── 00-introduction.md
+    │   ├── 01-variables/
+    │   │   ├── 00-introduction-variables.md
+    │   │   ├── 01_naming_and_using_variables.md + .py
+    │   │   ├── 02_avoiding_name_errors.md + .py
+    │   │   ├── 03_variables_are_labels.md + .py
+    │   │   └── exercises/
+    │   ├── 02-strings/
+    │   │   ├── 00-introduction-strings.md
+    │   │   ├── 01_change_case.md + .py
+    │   │   ├── 02_variables_in_strings.md + .py
+    │   │   ├── 03_tabs_newlines.md + .py
+    │   │   ├── 04_remove_whitespace.md + .py
+    │   │   ├── 05_remove_prefixes.md + .py
+    │   │   ├── 06_avoid_syntax_errors.md + .py
+    │   │   └── exercises/
+    │   ├── 03-numbers/
+    │   │   ├── 00-introduction-numbers.md
+    │   │   ├── 01_integer_operations.md + .py
+    │   │   ├── 02_floats.md + .py
+    │   │   ├── 03_integers_and_floats.md + .py
+    │   │   ├── 04_underscores_in_numbers.md + .py
+    │   │   ├── 05_multiple_assignment.md + .py
+    │   │   ├── 06_constants.md + .py
+    │   │   └── exercises/
+    │   ├── 04-comments/
+    │   │   ├── 00-introduction-comments.md
+    │   │   ├── 01_how_to_write_comments.md + .py
+    │   │   ├── 02_what_kind_of_comments.md + .py
+    │   │   └── exercises/
+    │   └── 05-zen-of-python/
+    │       ├── 00-introduction-zen-of-python.md
+    │       └── 01_the_zen_of_python.py
+    └── 03-introducing-lists/
+        ├── 00-introduction.md
+        └── 01-what-is-a-list/
+            ├── 01_accessing_elements.py          # Empty placeholder
+            ├── 02_index_positions_start_at_0.py  # Empty placeholder
+            └── 03_using_individual_values.py     # Empty placeholder
 ```
 
 ## Mandatory naming conventions
@@ -40,7 +64,8 @@ python-learning/
 - `.py` files: `snake_case`, lowercase, numbered with two digits when order matters.
   - Examples: `01_hello_world.py`, `01_naming_and_using_variables.py`.
 - `.md` files: `kebab-case` numbered with two digits (`01-notes.md`), except `README.md`, `.gitignore`, `AGENTS.md`, `LICENSE`.
-- Chapter folders live under `01-python-crash-course/`. Chapter intro goes in `00-introduction.md` at chapter level. Subtopic intro goes in `00-introduction-<subtopic>.md` inside the subtopic folder. Each chapter also has an `exercises/` folder for challenge solutions.
+- Chapter folders live under `01-python-crash-course/`. Chapter intro goes in `00-introduction.md` at chapter level. Subtopic intro goes in `00-introduction-<subtopic>.md` inside the subtopic folder.
+- Exercises live in an `exercises/` folder inside the corresponding topic folder (or at chapter root for a single-topic chapter such as `01-getting-started`).
 
 ## Content rules
 
@@ -55,11 +80,11 @@ python-learning/
 
 ## Workflow for adding a new chapter or subtopic
 
-1. Create the chapter folder under `01-python-crash-course/` (e.g., `03-numbers/`).
+1. Create the chapter folder under `01-python-crash-course/` (e.g., `03-introducing-lists/`).
 2. Create `00-introduction.md` at chapter level with the chapter theory.
-3. Create subtopic folders inside the chapter (e.g., `01-integers/`, `02-floats/`).
+3. Create subtopic folders inside the chapter (e.g., `01-what-is-a-list/`).
 4. Inside each subtopic folder, create `00-introduction-<subtopic>.md` first (theory), then the `.py` files.
-5. If the chapter has exercises, create an `exercises/` folder inside the chapter root (not inside subtopics).
+5. If a topic has exercises, create an `exercises/` folder inside the corresponding topic folder (or at chapter root for a single-topic chapter).
 6. Update the progress table in `README.md` with the new chapter row.
 7. Mirror everything in Spanish to `python-learning-spanish` before considering the task complete.
 
@@ -94,7 +119,7 @@ python-learning/
 ## Spanish mirror (keep in sync)
 
 - `python-learning` is the Git repository; docs in English.
-- `python-learning-spanish` at `C:\dev\python-learning-spanish` is the exact Spanish copy without `.git`, `.gitignore`, or `README.md`.
-- Every change to `python-learning` must be mirrored in Spanish: same structure, same file names, docs translated to Spanish.
+- `python-learning-spanish` at `C:\dev\python-learning-spanish` mirrors the repository content in Spanish (`README.md`, `AGENTS.md`, `LICENSE`, and chapter files), without `.git` or `.gitignore`.
+- Every change to `python-learning` must be mirrored in Spanish: same structure, docs translated to Spanish.
 - Always edit `python-learning` (English) first, then translate and mirror to `python-learning-spanish`. Never edit only the Spanish copy without reflecting the change in English.
-- Folder structure must be identical between both repos. File names may differ in language, but the tree shape must match.
+- The folder tree must be identical between both repositories. File names may differ in language (translated in the Spanish repo), but the tree shape must match.
