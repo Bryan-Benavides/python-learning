@@ -51,10 +51,32 @@ python-learning/
     │       └── 01_the_zen_of_python.py
     └── 03-introducing-lists/
         ├── 00-introduction.md
-        └── 01-what-is-a-list/
-            ├── 01_accessing_elements.py          # Empty placeholder
-            ├── 02_index_positions_start_at_0.py  # Empty placeholder
-            └── 03_using_individual_values.py     # Empty placeholder
+        ├── 01-what-is-a-list/
+        │   ├── 00-introduction-what-is-a-list.md
+        │   ├── 00_what_is_a_list.py
+        │   ├── 01_accessing_elements.md + .py
+        │   ├── 02_index_positions_start_at_0.md + .py
+        │   ├── 03_using_individual_values.md + .py
+        │   └── exercises/
+        │       ├── 18_names.py
+        │       ├── 19_greetings.py
+        │       └── 20_your_own_list.py
+        ├── 02-changing-adding-and-removing-elements/
+        │   ├── 00-introduction-changing-adding-and-removing-elements.md
+        │   ├── 01_modifying_elements.md + .py
+        │   ├── 02_adding_elements.md + .py
+        │   ├── 03_removing_elements.md + .py
+        │   └── exercises/
+        │       ├── 21_guest_list.py
+        │       ├── 22_changing_guest_list.py
+        │       ├── 23_more_guests.py
+        │       └── 24_shrinking_guest_list.py
+        └── 03-organizing-a-list/
+            ├── 00-introduction-organizing-a-list.md
+            ├── 01_sorting_a_list_permanently.py       # Empty placeholder
+            ├── 02_sorting_a_list_temporarily.py       # Empty placeholder
+            ├── 03_printing_a_list_in_reverse_order.py # Empty placeholder
+            └── 04_finding_the_length_of_a_list.py     # Empty placeholder
 ```
 
 ## Mandatory naming conventions
