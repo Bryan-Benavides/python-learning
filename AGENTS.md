@@ -71,12 +71,21 @@ python-learning/
         │       ├── 22_changing_guest_list.py
         │       ├── 23_more_guests.py
         │       └── 24_shrinking_guest_list.py
-        └── 03-organizing-a-list/
-            ├── 00-introduction-organizing-a-list.md
-            ├── 01_sorting_a_list_permanently.py       # Empty placeholder
-            ├── 02_sorting_a_list_temporarily.py       # Empty placeholder
-            ├── 03_printing_a_list_in_reverse_order.py # Empty placeholder
-            └── 04_finding_the_length_of_a_list.py     # Empty placeholder
+        ├── 03-organizing-a-list/
+        │   ├── 00-introduction-organizing-a-list.md
+        │   ├── 01_sorting_a_list_permanently.md + .py
+        │   ├── 02_sorting_a_list_temporarily.md + .py
+        │   ├── 03_printing_a_list_in_reverse_order.md + .py
+        │   ├── 04_finding_the_length_of_a_list.md + .py
+        │   └── exercises/
+        │       ├── 25_seeing_the_world.py
+        │       ├── 26_dinner_guests.py
+        │       └── 27_every_function.py
+        └── 04-avoiding-index-errors/
+            ├── 00-introduction-avoiding-index-errors.md
+            ├── 00_avoiding_index_errors.py
+            └── exercises/
+                └── 28_intentional_error.py
 ```
 
 ## Mandatory naming conventions

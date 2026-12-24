@@ -30,7 +30,7 @@ This guide follows the structure and teachings of **Python Crash Course** by Eri
 |---------|--------|-------|-----------|
 | 01 — Getting Started | ✅ Completed | [View notes](./01-python-crash-course/01-getting-started/01-notes.md) | [View exercises](./01-python-crash-course/01-getting-started/exercises/) |
 | 02 — Variables and Data Types | ✅ Completed | [View notes](./01-python-crash-course/02-variables-and-data-types/00-introduction.md) | [Variables](./01-python-crash-course/02-variables-and-data-types/01-variables/exercises/) · [Strings](./01-python-crash-course/02-variables-and-data-types/02-strings/exercises/) · [Numbers](./01-python-crash-course/02-variables-and-data-types/03-numbers/exercises/) · [Comments](./01-python-crash-course/02-variables-and-data-types/04-comments/exercises/) |
-| 03 — Introducing Lists | ⬜ Pending | [View notes](./01-python-crash-course/03-introducing-lists/00-introduction.md) | — |
+| 03 — Introducing Lists | ✅ Completed | [View notes](./01-python-crash-course/03-introducing-lists/00-introduction.md) | [What Is a List](./01-python-crash-course/03-introducing-lists/01-what-is-a-list/exercises/) · [Changing, Adding, and Removing Elements](./01-python-crash-course/03-introducing-lists/02-changing-adding-and-removing-elements/exercises/) · [Organizing a List](./01-python-crash-course/03-introducing-lists/03-organizing-a-list/exercises/) · [Avoiding Index Errors](./01-python-crash-course/03-introducing-lists/04-avoiding-index-errors/exercises/) |
 
 > The table is updated as I complete each chapter.
 
@@ -57,7 +57,8 @@ python-learning/
 │       ├── 00-introduction.md
 │       ├── 01-what-is-a-list/            # intro + theory .md + code .py + exercises/
 │       ├── 02-changing-adding-and-removing-elements/
-│       └── 03-organizing-a-list/
+│       ├── 03-organizing-a-list/
+│       └── 04-avoiding-index-errors/
 ├── projects/                            # My own projects (separate from the book)
 │   └── README.md
 ```

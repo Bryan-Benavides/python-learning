@@ -1,3 +1,3 @@
 # Organizing a List
 
-Often your programs will need to present lists in a particular order. Python gives you several ways to organize a list: you can sort it permanently, sort it temporarily, print it in reverse order, and find out how many items it contains. In this topic you will learn how to do each of these things.
+Lists are often created in an unpredictable order, because we cannot always control the order in which users enter their data. Although this is unavoidable in most circumstances, you will often need to present your information in a particular order. Sometimes you will want to preserve the original order of the list, but other times you will have to change the original order. Python provides several ways to organize lists, depending on the situation.
