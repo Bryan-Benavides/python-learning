@@ -18,4 +18,38 @@
 # Print the list to show that its order has changed.
 # Use sort() to change your list so it is stored in reverse alphabetical
 # order. Print the list to show that its order has changed.
-# TODO: Write your solution here.
+
+# Define the list of places (lowercase values so sorting works as expected)
+places = ['camp nou', 'hamburg', 'camino de santiago', 'new york', 'miami', 'tokyo']
+
+# Print the list in its original order
+print(places)
+
+# Use sorted() to display the list in alphabetical order without changing it
+print(sorted(places))
+
+# Confirm the list is still in its original order
+print(places)
+
+# Use sorted() with reverse=True to display the list in reverse alphabetical
+# order without changing the original list
+print(sorted(places, reverse=True))
+
+# Confirm the list is still in its original order
+print(places)
+
+# Use reverse() to reverse the order of the list permanently, then print it
+places.reverse()
+print(places)
+
+# Use reverse() again to return the list to its original order
+places.reverse()
+print(places)
+
+# Use sort() to store the list permanently in alphabetical order
+places.sort()
+print(places)
+
+# Use sort(reverse=True) to store the list permanently in reverse alphabetical order
+places.sort(reverse=True)
+print(places)
