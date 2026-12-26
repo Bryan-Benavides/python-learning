@@ -61,7 +61,9 @@ python-learning/
 │   │   └── 04-avoiding-index-errors/
 │   └── 04-working-with-lists/
 │       ├── 00-introduction.md
-│       └── 01-looping-through-an-entire-list/ # intro + theory .md + code .py
+│       ├── 01-looping-through-an-entire-list/ # intro + theory .md + code .py
+│       ├── 02-avoiding-indentation-errors/ # intro + theory .md + code .py + exercises/
+│       └── 03-making-numerical-lists/ # intro + theory .md + code .py + exercises/
 ├── projects/                            # My own projects (separate from the book)
 │   └── README.md
 ```

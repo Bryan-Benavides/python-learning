@@ -88,11 +88,35 @@ python-learning/
                 └── 28_intentional_error.py
     └── 04-working-with-lists/
         ├── 00-introduction.md
-        └── 01-looping-through-an-entire-list/
+        ├── 01-looping-through-an-entire-list/
             ├── 00-introduction-looping-through-an-entire-list.md
             ├── 01_a_closer_look_at_looping.md + .py
             ├── 02_doing_more_work_within_a_for_loop.md + .py
-            └── 03_doing_something_after_a_for_loop.md + .py
+            ├── 03_doing_something_after_a_for_loop.md + .py
+        ├── 02-avoiding-indentation-errors/
+            ├── 00-introduction-avoiding-indentation-errors.md
+            ├── 01_forgetting_to_indent.md + .py
+            ├── 02_forgetting_to_indent_additional_lines.md + .py
+            ├── 03_indenting_unnecessarily.md + .py
+            ├── 04_indenting_unnecessarily_after_the_loop.md + .py
+            ├── 05_forgetting_the_colon.md + .py
+            └── exercises/
+                ├── 29_pizzas.py
+                └── 30_animals.py
+        └── 03-making-numerical-lists/
+            ├── 00-introduction-making-numerical-lists.md
+            ├── 01_using_the_range_function.md + .py
+            ├── 02_using_range_to_make_a_list_of_numbers.md + .py
+            ├── 03_simple_statistics_with_a_list_of_numbers.md + .py
+            ├── 04_list_comprehensions.md + .py
+            └── exercises/
+                ├── 31_counting_to_twenty.py
+                ├── 32_one_million.py
+                ├── 33_summing_a_million.py
+                ├── 34_odd_numbers.py
+                ├── 35_threes.py
+                ├── 36_cubes.py
+                └── 37_cube_comprehension.py
 ```
 
 ## Mandatory naming conventions
