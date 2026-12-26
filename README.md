@@ -53,12 +53,15 @@ python-learning/
 │   │   ├── 03-numbers/
 │   │   ├── 04-comments/
 │   │   └── 05-zen-of-python/
-│   └── 03-introducing-lists/
+│   ├── 03-introducing-lists/
+│   │   ├── 00-introduction.md
+│   │   ├── 01-what-is-a-list/            # intro + theory .md + code .py + exercises/
+│   │   ├── 02-changing-adding-and-removing-elements/
+│   │   ├── 03-organizing-a-list/
+│   │   └── 04-avoiding-index-errors/
+│   └── 04-working-with-lists/
 │       ├── 00-introduction.md
-│       ├── 01-what-is-a-list/            # intro + theory .md + code .py + exercises/
-│       ├── 02-changing-adding-and-removing-elements/
-│       ├── 03-organizing-a-list/
-│       └── 04-avoiding-index-errors/
+│       └── 01-looping-through-an-entire-list/ # intro + theory .md + code .py
 ├── projects/                            # My own projects (separate from the book)
 │   └── README.md
 ```

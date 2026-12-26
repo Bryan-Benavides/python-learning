@@ -49,7 +49,7 @@ python-learning/
     │   └── 05-zen-of-python/
     │       ├── 00-introduction-zen-of-python.md
     │       └── 01_the_zen_of_python.py
-    └── 03-introducing-lists/
+    ├── 03-introducing-lists/
         ├── 00-introduction.md
         ├── 01-what-is-a-list/
         │   ├── 00-introduction-what-is-a-list.md
@@ -86,6 +86,13 @@ python-learning/
             ├── 00_avoiding_index_errors.py
             └── exercises/
                 └── 28_intentional_error.py
+    └── 04-working-with-lists/
+        ├── 00-introduction.md
+        └── 01-looping-through-an-entire-list/
+            ├── 00-introduction-looping-through-an-entire-list.md
+            ├── 01_a_closer_look_at_looping.md + .py
+            ├── 02_doing_more_work_within_a_for_loop.md + .py
+            └── 03_doing_something_after_a_for_loop.md + .py
 ```
 
 ## Mandatory naming conventions
