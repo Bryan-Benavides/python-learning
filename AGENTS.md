@@ -14,6 +14,7 @@ python-learning/
     ├── 01-getting-started/
     │   ├── 01-notes.md
     │   ├── 01_hello_world.py
+    │   ├── 02-summary.md
     │   └── exercises/
     ├── 02-variables-and-data-types/
     │   ├── 00-introduction.md
@@ -46,9 +47,10 @@ python-learning/
     │   │   ├── 01_how_to_write_comments.md + .py
     │   │   ├── 02_what_kind_of_comments.md + .py
     │   │   └── exercises/
-    │   └── 05-zen-of-python/
-    │       ├── 00-introduction-zen-of-python.md
-    │       └── 01_the_zen_of_python.py
+    │   ├── 05-zen-of-python/
+    │   │   ├── 00-introduction-zen-of-python.md
+    │   │   └── 01_the_zen_of_python.py
+    │   └── 06-summary.md
     ├── 03-introducing-lists/
         ├── 00-introduction.md
         ├── 01-what-is-a-list/
@@ -81,11 +83,12 @@ python-learning/
         │       ├── 25_seeing_the_world.py
         │       ├── 26_dinner_guests.py
         │       └── 27_every_function.py
-        └── 04-avoiding-index-errors/
-            ├── 00-introduction-avoiding-index-errors.md
-            ├── 00_avoiding_index_errors.py
-            └── exercises/
-                └── 28_intentional_error.py
+        ├── 04-avoiding-index-errors/
+        │   ├── 00-introduction-avoiding-index-errors.md
+        │   ├── 00_avoiding_index_errors.py
+        │   └── exercises/
+        │       └── 28_intentional_error.py
+        └── 05-summary.md
     └── 04-working-with-lists/
         ├── 00-introduction.md
         ├── 01-looping-through-an-entire-list/
@@ -103,7 +106,7 @@ python-learning/
             └── exercises/
                 ├── 29_pizzas.py
                 └── 30_animals.py
-        └── 03-making-numerical-lists/
+        ├── 03-making-numerical-lists/
             ├── 00-introduction-making-numerical-lists.md
             ├── 01_using_the_range_function.md + .py
             ├── 02_using_range_to_make_a_list_of_numbers.md + .py
@@ -117,6 +120,35 @@ python-learning/
                 ├── 35_threes.py
                 ├── 36_cubes.py
                 └── 37_cube_comprehension.py
+        ├── 04-working-with-part-of-a-list/
+            ├── 00-introduction-working-with-part-of-a-list.md
+            ├── 01_slicing_a_list.md + .py
+            ├── 02_looping_through_a_slice.md + .py
+            ├── 03_copying_a_list.md + .py
+            └── exercises/
+                ├── 38_slices.py
+                ├── 39_my_pizzas_your_pizzas.py
+                └── 40_more_loops.py
+        ├── 05-tuples/
+            ├── 00-introduction-tuples.md
+            ├── 01_defining_a_tuple.md + .py
+            ├── 02_looping_through_all_values_in_a_tuple.md + .py
+            ├── 03_overwriting_a_tuple.md + .py
+            └── exercises/
+                ├── 41_buffet.py
+                ├── 42_tuple_slices.py
+                └── 43_tuple_statistics.py
+        ├── 06-styling-your-code/
+        │   ├── 00-introduction-styling-your-code.md
+        │   ├── 01_the_style_guide.md + .py
+        │   ├── 02_indentation.md + .py
+        │   ├── 03_line_length.md + .py
+        │   ├── 04_blank_lines.md + .py
+        │   ├── 05_other_style_guidelines.md + .py
+        │   └── exercises/
+        │       ├── 44_pep_8.py
+        │       └── 45_code_review.py
+        └── 07-summary.md
 ```
 
 ## Mandatory naming conventions
@@ -128,6 +160,7 @@ python-learning/
 - `.md` files: `kebab-case` numbered with two digits (`01-notes.md`), except `README.md`, `.gitignore`, `AGENTS.md`, `LICENSE`.
 - Chapter folders live under `01-python-crash-course/`. Chapter intro goes in `00-introduction.md` at chapter level. Subtopic intro goes in `00-introduction-<subtopic>.md` inside the subtopic folder.
 - Exercises live in an `exercises/` folder inside the corresponding topic folder (or at chapter root for a single-topic chapter such as `01-getting-started`).
+- Chapter summaries live at the chapter root after the last subtopic: `NN-summary.md` (for example, `02-summary.md`, `06-summary.md`).
 
 ## Content rules
 

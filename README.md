@@ -28,9 +28,10 @@ This guide follows the structure and teachings of **Python Crash Course** by Eri
 
 | Chapter | Status | Notes | Exercises |
 |---------|--------|-------|-----------|
-| 01 — Getting Started | ✅ Completed | [View notes](./01-python-crash-course/01-getting-started/01-notes.md) | [View exercises](./01-python-crash-course/01-getting-started/exercises/) |
-| 02 — Variables and Data Types | ✅ Completed | [View notes](./01-python-crash-course/02-variables-and-data-types/00-introduction.md) | [Variables](./01-python-crash-course/02-variables-and-data-types/01-variables/exercises/) · [Strings](./01-python-crash-course/02-variables-and-data-types/02-strings/exercises/) · [Numbers](./01-python-crash-course/02-variables-and-data-types/03-numbers/exercises/) · [Comments](./01-python-crash-course/02-variables-and-data-types/04-comments/exercises/) |
-| 03 — Introducing Lists | ✅ Completed | [View notes](./01-python-crash-course/03-introducing-lists/00-introduction.md) | [What Is a List](./01-python-crash-course/03-introducing-lists/01-what-is-a-list/exercises/) · [Changing, Adding, and Removing Elements](./01-python-crash-course/03-introducing-lists/02-changing-adding-and-removing-elements/exercises/) · [Organizing a List](./01-python-crash-course/03-introducing-lists/03-organizing-a-list/exercises/) · [Avoiding Index Errors](./01-python-crash-course/03-introducing-lists/04-avoiding-index-errors/exercises/) |
+| 01 — Getting Started | ✅ Completed | [View notes](./01-python-crash-course/01-getting-started/01-notes.md) · [Summary](./01-python-crash-course/01-getting-started/02-summary.md) | [View exercises](./01-python-crash-course/01-getting-started/exercises/) |
+| 02 — Variables and Data Types | ✅ Completed | [View notes](./01-python-crash-course/02-variables-and-data-types/00-introduction.md) · [Summary](./01-python-crash-course/02-variables-and-data-types/06-summary.md) | [Variables](./01-python-crash-course/02-variables-and-data-types/01-variables/exercises/) · [Strings](./01-python-crash-course/02-variables-and-data-types/02-strings/exercises/) · [Numbers](./01-python-crash-course/02-variables-and-data-types/03-numbers/exercises/) · [Comments](./01-python-crash-course/02-variables-and-data-types/04-comments/exercises/) |
+| 03 — Introducing Lists | ✅ Completed | [View notes](./01-python-crash-course/03-introducing-lists/00-introduction.md) · [Summary](./01-python-crash-course/03-introducing-lists/05-summary.md) | [What Is a List](./01-python-crash-course/03-introducing-lists/01-what-is-a-list/exercises/) · [Changing, Adding, and Removing Elements](./01-python-crash-course/03-introducing-lists/02-changing-adding-and-removing-elements/exercises/) · [Organizing a List](./01-python-crash-course/03-introducing-lists/03-organizing-a-list/exercises/) · [Avoiding Index Errors](./01-python-crash-course/03-introducing-lists/04-avoiding-index-errors/exercises/) |
+| 04 — Working with Lists | ✅ Completed | [View notes](./01-python-crash-course/04-working-with-lists/00-introduction.md) · [Summary](./01-python-crash-course/04-working-with-lists/07-summary.md) | [Avoiding Indentation Errors](./01-python-crash-course/04-working-with-lists/02-avoiding-indentation-errors/exercises/) · [Making Numerical Lists](./01-python-crash-course/04-working-with-lists/03-making-numerical-lists/exercises/) · [Working with Part of a List](./01-python-crash-course/04-working-with-lists/04-working-with-part-of-a-list/exercises/) · [Tuples](./01-python-crash-course/04-working-with-lists/05-tuples/exercises/) · [Styling Your Code](./01-python-crash-course/04-working-with-lists/06-styling-your-code/exercises/) |
 
 > The table is updated as I complete each chapter.
 
@@ -45,6 +46,7 @@ python-learning/
 │   ├── 01-getting-started/
 │   │   ├── 01-notes.md
 │   │   ├── 01_hello_world.py
+│   │   ├── 02-summary.md
 │   │   └── exercises/                   # My solutions to book challenges
 │   ├── 02-variables-and-data-types/
 │   │   ├── 00-introduction.md
@@ -52,18 +54,24 @@ python-learning/
 │   │   ├── 02-strings/
 │   │   ├── 03-numbers/
 │   │   ├── 04-comments/
-│   │   └── 05-zen-of-python/
+│   │   ├── 05-zen-of-python/
+│   │   └── 06-summary.md
 │   ├── 03-introducing-lists/
 │   │   ├── 00-introduction.md
 │   │   ├── 01-what-is-a-list/            # intro + theory .md + code .py + exercises/
 │   │   ├── 02-changing-adding-and-removing-elements/
 │   │   ├── 03-organizing-a-list/
-│   │   └── 04-avoiding-index-errors/
+│   │   ├── 04-avoiding-index-errors/
+│   │   └── 05-summary.md
 │   └── 04-working-with-lists/
 │       ├── 00-introduction.md
 │       ├── 01-looping-through-an-entire-list/ # intro + theory .md + code .py
 │       ├── 02-avoiding-indentation-errors/ # intro + theory .md + code .py + exercises/
-│       └── 03-making-numerical-lists/ # intro + theory .md + code .py + exercises/
+│       ├── 03-making-numerical-lists/ # intro + theory .md + code .py + exercises/
+│       ├── 04-working-with-part-of-a-list/ # intro + theory .md + code .py + exercises/
+│       ├── 05-tuples/                   # intro + theory .md + code .py + exercises/
+│       ├── 06-styling-your-code/        # intro + theory .md + code .py + exercises/
+│       └── 07-summary.md
 ├── projects/                            # My own projects (separate from the book)
 │   └── README.md
 ```
@@ -83,6 +91,7 @@ Each chapter folder under `01-python-crash-course/` contains:
 - `00-introduction.md` — Chapter introduction
 - Topic folders (e.g., `01-variables/`, `02-strings/`) with their own intro, theory `.md`, documented `.py`, and `exercises/` folder
 - Chapter 1 uses a single-topic layout: `01-notes.md`, `01_hello_world.py`, and `exercises/`
+- A chapter summary is placed at the end of each chapter folder (e.g., `02-summary.md`, `06-summary.md`, `05-summary.md`, `07-summary.md`)
 
 ## License
 
