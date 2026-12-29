@@ -89,7 +89,7 @@ python-learning/
         │   └── exercises/
         │       └── 28_intentional_error.py
         └── 05-summary.md
-    └── 04-working-with-lists/
+    ├── 04-working-with-lists/
         ├── 00-introduction.md
         ├── 01-looping-through-an-entire-list/
             ├── 00-introduction-looping-through-an-entire-list.md
@@ -149,6 +149,22 @@ python-learning/
         │       ├── 44_pep_8.py
         │       └── 45_code_review.py
         └── 07-summary.md
+    └── 05-if-statements/
+        ├── 00-introduction.md
+        ├── 01_a_simple_example.md + .py
+        └── 01-conditional-tests/
+            ├── 00-introduction-conditional-tests.md
+            ├── 01_checking_for_equality.md + .py
+            ├── 02_ignoring_case_when_checking_for_equality.md + .py
+            ├── 03_checking_for_inequality.md + .py
+            ├── 04_numerical_comparisons.md + .py
+            ├── 05_checking_multiple_conditions.md + .py
+            ├── 06_checking_whether_a_value_is_in_a_list.md + .py
+            ├── 07_checking_whether_a_value_is_not_in_a_list.md + .py
+            ├── 08_boolean_expressions.md + .py
+            └── exercises/
+                ├── 46_conditional_tests.py
+                └── 47_more_conditional_tests.py
 ```
 
 ## Mandatory naming conventions
