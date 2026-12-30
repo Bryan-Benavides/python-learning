@@ -174,7 +174,7 @@ python-learning/
     │   │       ├── 44_pep_8.py
     │   │       └── 45_code_review.py
     │   └── 07-summary.md
-    └── 05-if-statements/
+    ├── 05-if-statements/
         ├── 00-introduction.md
         ├── 01_a_simple_example.md + .py
         ├── 01-conditional-tests/
@@ -220,6 +220,22 @@ python-learning/
         │       ├── 57_styling_if_statements.py
         │       └── 58_your_ideas.py
         └── 05-summary.md
+    └── 06-dictionaries/
+        ├── 00-introduction.md
+        ├── 01_a_simple_dictionary.md + .py
+        └── 01-working-with-dictionaries/
+            ├── 00-introduction-working-with-dictionaries.md
+            ├── 01_accessing_values_in_a_dictionary.md + .py
+            ├── 02_adding_new_key_value_pairs.md + .py
+            ├── 03_starting_with_an_empty_dictionary.md + .py
+            ├── 04_modifying_values_in_a_dictionary.md + .py
+            ├── 05_removing_key_value_pairs.md + .py
+            ├── 06_a_dictionary_of_similar_objects.md + .py
+            ├── 07_using_get_to_access_values.md + .py
+            └── exercises/
+                ├── 59_person.py
+                ├── 60_favorite_numbers.py
+                └── 61_glossary.py
 ```
 
 ## Mandatory naming conventions

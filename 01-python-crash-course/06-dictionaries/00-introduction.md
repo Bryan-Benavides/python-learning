@@ -1,0 +1,5 @@
+# Chapter 6: Dictionaries
+
+In this chapter you will learn how to use Python dictionaries, which allow you to connect related pieces of information. You will discover how to access the information once it is in a dictionary and how to modify it. Because dictionaries can store an almost unlimited amount of information, we will see how to loop through the data they contain. You will also learn how to nest dictionaries inside lists, lists inside dictionaries, and even dictionaries inside other dictionaries.
+
+Understanding dictionaries will allow you to model a wide variety of real-world objects more accurately. You will be able to create a dictionary that represents a person and store all the information you want about that person: name, age, location, profession, and any other personal aspect you can describe. You will be able to store two kinds of information that can be related to each other, such as a list of words and their meanings, a list of people's names with their favorite numbers, or a list of mountains with their heights.
