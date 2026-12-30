@@ -5,7 +5,14 @@
 # print(5+3)
 # The output should be four lines with the number 8 once in each.
 
+# Use four different arithmetic operations that all result in 8
 print(4 + 4)
 print(16 - 8)
 print(4 * 2)
-print (16 / 2)
+print(16 / 2)
+
+# Output:
+# 8
+# 8
+# 8
+# 8.0

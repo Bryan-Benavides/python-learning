@@ -8,15 +8,38 @@
 #   foods. Add a line that rewrites the tuple and then use a for loop to print
 #   each of the items on the revised menu.
 
-print("Lista original del menú de comidas:")
-foods = ('carne asada', 'pollo asado', 'arroz blanco', 'sopa de verduras', 'pan')
+# Print the original menu
+print("Original food menu:")
+foods = (
+    'grilled beef', 'roasted chicken', 'white rice',
+    'vegetable soup', 'bread'
+)
 for food in foods:
     print(food)
 
-# Intentar cambiar el valor del elemento ubicado en el indice 0 de la tupla.
-# foods[0] = 'filete de cerdo' # Puedes quitar el '#' para probar el error.
+# Trying to modify an item raises TypeError because tuples are immutable.
+# foods[0] = 'pork chop'  # Uncomment to test the error.
 
-print("\nLista cambiada del menú de comidas:")
-foods = ('carne asada', 'fajas de carne', 'arroz blanco', 'sopa de verduras', 'filete de cerdo')
+# Replace two items by assigning a new tuple, then print the revised menu
+print("\nRevised food menu:")
+foods = (
+    'grilled beef', 'meat strips', 'white rice',
+    'vegetable soup', 'pork tenderloin'
+)
 for food in foods:
     print(food)
+
+# Output:
+# Original food menu:
+# grilled beef
+# roasted chicken
+# white rice
+# vegetable soup
+# bread
+#
+# Revised food menu:
+# grilled beef
+# meat strips
+# white rice
+# vegetable soup
+# pork tenderloin

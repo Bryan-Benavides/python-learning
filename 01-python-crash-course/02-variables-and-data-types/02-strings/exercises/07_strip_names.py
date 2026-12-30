@@ -4,10 +4,27 @@
 # at least once. Print the name once so the whitespace around it is displayed.
 # Then print the name using each of the three functions we've seen: lstrip(), rstrip() and strip().
 
+# Store a name with leading and trailing whitespace
 name = "\n\t Scott \n\t"
 
+# Print the name with the whitespace visible
 print(name)
 
-print(name.lstrip()) # Use lstrip()
-print(name.rstrip()) # Use rstrip()
-print(name.strip())  # Use strip()
+# Remove whitespace only from the left
+print(name.lstrip())
+
+# Remove whitespace only from the right
+print(name.rstrip())
+
+# Remove whitespace from both ends
+print(name.strip())
+
+# Output:
+#
+# 	 Scott 
+# 	
+# Scott 
+# 	
+#
+# 	 Scott
+# Scott

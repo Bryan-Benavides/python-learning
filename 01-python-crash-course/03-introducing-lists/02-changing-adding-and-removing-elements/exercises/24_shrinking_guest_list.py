@@ -68,3 +68,46 @@ del guests[0]  # Remove Dad
 
 # Confirm the list is empty
 print(guests)
+
+# Output:
+# Hi Dad, I'm inviting you to dinner tonight. I hope you can make it.
+#
+# Hi Mom, I'm inviting you to dinner tonight. I hope you don't miss it.
+#
+# Hello, I hope everything is going well, Messi. I'm inviting you to dinner; it's my dream. I hope you can make it.
+#
+# Hello, how are you, Pedri? I'm inviting you to dinner at my house, for Barca's sixth Champions League title. I hope you can make it.
+#
+# I found a bigger table, so I'm going to invite more people.
+#
+# Hello, how are you, Lamine? I'm inviting you to dinner at my house tonight, champ.
+#
+# Hi Dad, I'm inviting you to dinner tonight. I hope you can make it.
+#
+# Hi Mom, I'm inviting you to dinner tonight. I hope you don't miss it.
+#
+# Hello, I hope everything is going well, Rodri. I'm inviting you to dinner at my house tonight, champ.
+#
+# Hello, I hope everything is going well, Messi. I'm inviting you to dinner; it's my dream. I hope you can make it.
+#
+# Hello, how are you, Pedri? I'm inviting you to dinner at my house, for Barca's sixth Champions League title. I hope you can make it.
+#
+# Hello, how are you, Dani Olmo? I hope everything is going well, champ. I'm inviting you to dinner at my house tonight.
+#
+# Good afternoon, I'm truly sorry everyone, but they made my table smaller and only two people will be able to make it. I'm really sorry and I hope you all have a great day.
+#
+# I'm really sorry, Dani Olmo, but they cut my tables. I hope you have a good one, truly.
+#
+# I'm really sorry, Pedri, they made my table smaller. Maybe next time, but thank you so much for everything.
+#
+# I'm truly sorry, Messi, they made my table smaller. I really wanted you to come; it'll be another time. Thank you so much for everything.
+#
+# I'm really sorry, Rodri, they made my table smaller. Maybe next time; thank you so much for everything.
+#
+# I'm really sorry, Lamine, they made my table smaller. Maybe next time; thank you so much for everything, champ.
+#
+# Dad is still invited, please don't miss it.
+#
+# Mom is still invited, please don't miss it.
+#
+# []

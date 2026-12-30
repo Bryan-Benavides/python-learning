@@ -14,3 +14,11 @@ print(f"{friends[2].title()}, my friend through every experience.")  # Mick
 print(f"{friends[3].title()}, such an adventurous person.")  # Gerald
 print(f"{friends[4].title()}, a very funny friend and a great person.")  # Mauricio
 print(f"{friends[5].title()}, a very strange person, but a good one.")  # Ricardo
+
+# Output:
+# Wilberth, you are the one and only best Sensei.
+# Pablo, you are my most authentic friend, forever.
+# Mick, my friend through every experience.
+# Gerald, such an adventurous person.
+# Mauricio, a very funny friend and a great person.
+# Ricardo, a very strange person, but a good one.

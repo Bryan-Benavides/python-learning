@@ -23,3 +23,10 @@ print(messages)
 
 messages = f"I will buy a {sports_motorcycles[0]} or a {sports_motorcycles[2]} for my dad, it's a promise."  # Yamaha XSR700 or Suzuki SV650
 print(messages)
+
+# Output:
+# I will buy a BMW M3 GTR, I promise.
+# I will own a Nissan Skyline GTR 34, I promise.
+# My dream is to have a Lamborghini Murciélago, and also a Lamborghini Gallardo.
+# I will buy a Honda CB650R.
+# I will buy a Yamaha XSR700 or a Suzuki SV650 for my dad, it's a promise.

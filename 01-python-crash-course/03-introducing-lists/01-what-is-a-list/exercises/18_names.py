@@ -12,3 +12,11 @@ print(friends[2].title())  # Mick
 print(friends[3].title())  # Gerald
 print(friends[4].title())  # Mauricio
 print(friends[5].title())  # Ricardo
+
+# Output:
+# Wilberth
+# Pablo
+# Mick
+# Gerald
+# Mauricio
+# Ricardo

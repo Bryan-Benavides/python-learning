@@ -31,3 +31,15 @@ print(f"Hi {guests[0].title()}, I'm inviting you to dinner tonight. I hope you c
 print(f"Hi {guests[1].title()}, I'm inviting you to dinner tonight. I hope you don't miss it.")  # Mom
 print(f"Hello, I hope everything is going well, {guests[2].title()}. I'm inviting you to dinner; it's my dream. I hope you can make it.")  # Messi
 print(f"Hello, how are you, {guests[3].title()}? I'm inviting you to dinner at my house, for Barca's sixth Champions League title. I hope you can make it.")  # Pedri
+
+# Output:
+# Hi Dad, I'm inviting you to dinner tonight. I hope you can make it.
+# Hi Mom, I'm inviting you to dinner tonight. I hope you don't miss it.
+# Hello, I hope everything is going well, Messi. I'm inviting you to dinner; it's my dream. I hope you can make it.
+# Hello, how are you, Raphinha? I'm inviting you to dinner at my house, for all your goals. I hope you can make it.
+#
+# Unfortunately, Raphinha won't be able to make it to dinner. What a shame.
+# Hi Dad, I'm inviting you to dinner tonight. I hope you can make it.
+# Hi Mom, I'm inviting you to dinner tonight. I hope you don't miss it.
+# Hello, I hope everything is going well, Messi. I'm inviting you to dinner; it's my dream. I hope you can make it.
+# Hello, how are you, Pedri? I'm inviting you to dinner at my house, for Barca's sixth Champions League title. I hope you can make it.

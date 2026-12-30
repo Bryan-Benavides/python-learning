@@ -4,6 +4,9 @@
 # Then use the removesuffix() method to display the filename without the file extension,
 # as some file explorers do.
 
+# Store the filename and remove its .txt suffix
 filename = 'python_notes.txt'
-
 print(filename.removesuffix('.txt'))
+
+# Output:
+# python_notes

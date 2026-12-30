@@ -3,14 +3,33 @@
 # sum() to inspect the values in the tuple. Then use a for loop to print each
 # number in the tuple.
 
+# Store five numbers in a tuple
 numbers = (3, 11, 9, 8, 10)
 
-print(f"Esta es la tupla: {numbers}\n")
+# Inspect the tuple with min(), max(), and sum()
+print(f"This is the tuple: {numbers}\n")
 
-print(f"Numero minimo de la tupla: {min(numbers)}\n")
-print(f"Numero maximo de la tupla: {max(numbers)}\n")
-print(f"Suma total de los numeros de la tupla: {sum(numbers)}\n")
+print(f"Minimum number in the tuple: {min(numbers)}\n")
+print(f"Maximum number in the tuple: {max(numbers)}\n")
+print(f"Total sum of the numbers in the tuple: {sum(numbers)}\n")
 
-print("Todos los valores de los elementos de la tupla:")
+# Print each value in the tuple with a for loop
+print("All the values in the tuple:")
 for number in numbers:
     print(number)
+
+# Output:
+# This is the tuple: (3, 11, 9, 8, 10)
+#
+# Minimum number in the tuple: 3
+#
+# Maximum number in the tuple: 11
+#
+# Total sum of the numbers in the tuple: 41
+#
+# All the values in the tuple:
+# 3
+# 11
+# 9
+# 8
+# 10

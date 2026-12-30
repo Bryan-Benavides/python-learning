@@ -53,3 +53,14 @@ print(places)
 # Use sort(reverse=True) to store the list permanently in reverse alphabetical order
 places.sort(reverse=True)
 print(places)
+
+# Output:
+# ['camp nou', 'hamburg', 'camino de santiago', 'new york', 'miami', 'tokyo']
+# ['camino de santiago', 'camp nou', 'hamburg', 'miami', 'new york', 'tokyo']
+# ['camp nou', 'hamburg', 'camino de santiago', 'new york', 'miami', 'tokyo']
+# ['tokyo', 'new york', 'miami', 'hamburg', 'camp nou', 'camino de santiago']
+# ['camp nou', 'hamburg', 'camino de santiago', 'new york', 'miami', 'tokyo']
+# ['tokyo', 'miami', 'new york', 'camino de santiago', 'hamburg', 'camp nou']
+# ['camp nou', 'hamburg', 'camino de santiago', 'new york', 'miami', 'tokyo']
+# ['camino de santiago', 'camp nou', 'hamburg', 'miami', 'new york', 'tokyo']
+# ['tokyo', 'new york', 'miami', 'hamburg', 'camp nou', 'camino de santiago']

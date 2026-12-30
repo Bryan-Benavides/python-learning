@@ -64,3 +64,38 @@ print(f"After reverse() again, the list returns to its previous order: {countrie
 
 # len(): find the number of items in the list
 print(f"The list contains {len(countries)} items.")
+
+# Output:
+# This is the original order of the list: ['nicaragua', 'argentina', 'brazil', 'colombia', 'spain', 'germany', 'italy']
+#
+# After modifying an element by index: ['nicaragua', 'argentina', 'brazil', 'colombia', 'france', 'germany', 'italy']
+#
+# After append('canada'): ['nicaragua', 'argentina', 'brazil', 'colombia', 'france', 'germany', 'italy', 'canada']
+#
+# After insert(0, 'peru'): ['peru', 'nicaragua', 'argentina', 'brazil', 'colombia', 'france', 'germany', 'italy', 'canada']
+#
+# After remove('italy'): ['peru', 'nicaragua', 'argentina', 'brazil', 'colombia', 'france', 'germany', 'canada']
+#
+# After pop(), we removed the last country: canada
+# The list is now: ['peru', 'nicaragua', 'argentina', 'brazil', 'colombia', 'france', 'germany']
+#
+# After pop(0), we removed the first country: peru
+# The list is now: ['nicaragua', 'argentina', 'brazil', 'colombia', 'france', 'germany']
+#
+# After del countries[1]: ['nicaragua', 'brazil', 'colombia', 'france', 'germany']
+#
+# After sort() in alphabetical order: ['brazil', 'colombia', 'france', 'germany', 'nicaragua']
+#
+# After sort(reverse=True) in reverse alphabetical order: ['nicaragua', 'germany', 'france', 'colombia', 'brazil']
+#
+# Temporarily sorted in alphabetical order: ['brazil', 'colombia', 'france', 'germany', 'nicaragua']
+# The stored list keeps the last permanent order: ['nicaragua', 'germany', 'france', 'colombia', 'brazil']
+#
+# Temporarily sorted in reverse alphabetical order: ['nicaragua', 'germany', 'france', 'colombia', 'brazil']
+# The stored list still keeps the last permanent order: ['nicaragua', 'germany', 'france', 'colombia', 'brazil']
+#
+# After reverse(), the order is permanently reversed: ['brazil', 'colombia', 'france', 'germany', 'nicaragua']
+#
+# After reverse() again, the list returns to its previous order: ['nicaragua', 'germany', 'france', 'colombia', 'brazil']
+#
+# The list contains 5 items.

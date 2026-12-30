@@ -12,3 +12,6 @@ average_result = (number_1 + number_2 + number_3) / 3
 
 # Print the result to the screen.
 print(average_result)
+
+# Output:
+# 77.33333333333333
