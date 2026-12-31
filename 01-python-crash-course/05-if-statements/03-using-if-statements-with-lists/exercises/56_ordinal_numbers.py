@@ -8,7 +8,10 @@
 #   ending for each number. The output should be "1st 2nd 3rd 4th 5th 6th
 #   7th 8th 9th", and each result should appear on a separate line.
 
+# Store the numbers from 1 through 9 in a list.
 ordinal_numbers = list(range(1, 10))
+
+# Print the proper English ordinal ending for each number.
 for ordinal_number in ordinal_numbers:
     if ordinal_number == 1:
         print("1st")
@@ -18,3 +21,14 @@ for ordinal_number in ordinal_numbers:
         print("3rd")
     else:
         print(f"{ordinal_number}th")
+
+# Output:
+# 1st
+# 2nd
+# 3rd
+# 4th
+# 5th
+# 6th
+# 7th
+# 8th
+# 9th

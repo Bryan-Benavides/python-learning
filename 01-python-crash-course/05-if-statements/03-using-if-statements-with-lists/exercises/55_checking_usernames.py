@@ -12,13 +12,23 @@
 #   'JUAN' should not be accepted. (To do this, you'll need a copy of
 #   current_users with the lowercase version of all existing users).
 
+# Define the current users and the new users trying to register.
 current_users = ['john', 'scott', 'logan', 'charles', 'Logan']
 new_users = ['stark', 'banner', 'peter', 'Charles', 'logan']
 
+# Make a lowercase copy of current_users for case-insensitive comparison.
 current_users_lower = [user.lower() for user in current_users]
 
+# Check whether each new username has already been taken.
 for new_user in new_users:
     if new_user.lower() in current_users_lower:
-        print("Este nombre ya existe, debera introducir otro nombre.")
+        print("This username already exists, you must enter another one.")
     else:
-        print("El nombre de usuario esta disponible.")
+        print("The username is available.")
+
+# Output:
+# The username is available.
+# The username is available.
+# The username is available.
+# This username already exists, you must enter another one.
+# This username already exists, you must enter another one.
