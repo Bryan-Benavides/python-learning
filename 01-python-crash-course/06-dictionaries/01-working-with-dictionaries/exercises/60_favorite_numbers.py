@@ -5,12 +5,27 @@
 # person's name and their favorite number. To make it more fun, you can ask
 # your friends to get real data for your program.
 
-# Define una lista con 5 pares clave-valor que contienen el nombre de la persona y su numero favorito.
-favorite_numbers = {'wilberth': 4, 'pablo': 7, 'mick': 4, 'gerald': 3, 'mauricio': 7}
+# Define a dictionary with 5 key-value pairs that contain each person's name
+# and their favorite number.
+favorite_numbers = {
+    'wilberth': 4,
+    'pablo': 7,
+    'mick': 4,
+    'gerald': 3,
+    'mauricio': 7,
+}
 
-# Imprime el nombre de la persona y su numero favorito accediendo a las claves del diccionario.
-print(f"El numero favorito de Wilberth es: {favorite_numbers['wilberth']}")
-print(f"El numero favorito de Pablo es: {favorite_numbers['pablo']}")
-print(f"El numero favorito de Mick es: {favorite_numbers['mick']}")
-print(f"El numero favorito de Gerald es: {favorite_numbers['gerald']}")
-print(f"El numero favorito de Mauricio es: {favorite_numbers['mauricio']}")
+# Print each person's name and favorite number by accessing the dictionary
+# keys.
+print(f"Wilberth's favorite number is: {favorite_numbers['wilberth']}")
+print(f"Pablo's favorite number is: {favorite_numbers['pablo']}")
+print(f"Mick's favorite number is: {favorite_numbers['mick']}")
+print(f"Gerald's favorite number is: {favorite_numbers['gerald']}")
+print(f"Mauricio's favorite number is: {favorite_numbers['mauricio']}")
+
+# Output:
+# Wilberth's favorite number is: 4
+# Pablo's favorite number is: 7
+# Mick's favorite number is: 4
+# Gerald's favorite number is: 3
+# Mauricio's favorite number is: 7

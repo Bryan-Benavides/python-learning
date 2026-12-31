@@ -223,19 +223,29 @@ python-learning/
     └── 06-dictionaries/
         ├── 00-introduction.md
         ├── 01_a_simple_dictionary.md + .py
-        └── 01-working-with-dictionaries/
-            ├── 00-introduction-working-with-dictionaries.md
-            ├── 01_accessing_values_in_a_dictionary.md + .py
-            ├── 02_adding_new_key_value_pairs.md + .py
-            ├── 03_starting_with_an_empty_dictionary.md + .py
-            ├── 04_modifying_values_in_a_dictionary.md + .py
-            ├── 05_removing_key_value_pairs.md + .py
-            ├── 06_a_dictionary_of_similar_objects.md + .py
-            ├── 07_using_get_to_access_values.md + .py
+        ├── 01-working-with-dictionaries/
+        │   ├── 00-introduction-working-with-dictionaries.md
+        │   ├── 01_accessing_values_in_a_dictionary.md + .py
+        │   ├── 02_adding_new_key_value_pairs.md + .py
+        │   ├── 03_starting_with_an_empty_dictionary.md + .py
+        │   ├── 04_modifying_values_in_a_dictionary.md + .py
+        │   ├── 05_removing_key_value_pairs.md + .py
+        │   ├── 06_a_dictionary_of_similar_objects.md + .py
+        │   ├── 07_using_get_to_access_values.md + .py
+        │   └── exercises/
+        │       ├── 59_person.py
+        │       ├── 60_favorite_numbers.py
+        │       └── 61_glossary.py
+        └── 02-looping-through-a-dictionary/
+            ├── 00-introduction-looping-through-a-dictionary.md
+            ├── 01_all_key_value_pairs.md + .py
+            ├── 02_all_keys.md + .py
+            ├── 03_keys_in_particular_order.md + .py
+            ├── 04_all_values.md + .py
             └── exercises/
-                ├── 59_person.py
-                ├── 60_favorite_numbers.py
-                └── 61_glossary.py
+                ├── 62_glossary_2.py
+                ├── 63_rivers.py
+                └── 64_polling.py
 ```
 
 ## Mandatory naming conventions

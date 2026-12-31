@@ -33,7 +33,7 @@ This guide follows the structure and teachings of **Python Crash Course** by Eri
 | 03 — Introducing Lists | ✅ Completed | [View notes](./01-python-crash-course/03-introducing-lists/00-introduction.md) · [Summary](./01-python-crash-course/03-introducing-lists/05-summary.md) | [What Is a List](./01-python-crash-course/03-introducing-lists/01-what-is-a-list/exercises/) · [Changing, Adding, and Removing Elements](./01-python-crash-course/03-introducing-lists/02-changing-adding-and-removing-elements/exercises/) · [Organizing a List](./01-python-crash-course/03-introducing-lists/03-organizing-a-list/exercises/) · [Avoiding Index Errors](./01-python-crash-course/03-introducing-lists/04-avoiding-index-errors/exercises/) |
 | 04 — Working with Lists | ✅ Completed | [View notes](./01-python-crash-course/04-working-with-lists/00-introduction.md) · [Summary](./01-python-crash-course/04-working-with-lists/07-summary.md) | [Avoiding Indentation Errors](./01-python-crash-course/04-working-with-lists/02-avoiding-indentation-errors/exercises/) · [Making Numerical Lists](./01-python-crash-course/04-working-with-lists/03-making-numerical-lists/exercises/) · [Working with Part of a List](./01-python-crash-course/04-working-with-lists/04-working-with-part-of-a-list/exercises/) · [Tuples](./01-python-crash-course/04-working-with-lists/05-tuples/exercises/) · [Styling Your Code](./01-python-crash-course/04-working-with-lists/06-styling-your-code/exercises/) |
 | 05 — If Statements | ✅ Completed | [View notes](./01-python-crash-course/05-if-statements/00-introduction.md) · [Summary](./01-python-crash-course/05-if-statements/05-summary.md) | [Conditional Tests](./01-python-crash-course/05-if-statements/01-conditional-tests/exercises/) · [If Statements](./01-python-crash-course/05-if-statements/02-if-statements/exercises/) · [Using if Statements with Lists](./01-python-crash-course/05-if-statements/03-using-if-statements-with-lists/exercises/) · [Styling if Statements](./01-python-crash-course/05-if-statements/04-styling-if-statements/exercises/) |
-| 06 — Dictionaries | 🚧 In Progress | [View notes](./01-python-crash-course/06-dictionaries/00-introduction.md) | [Working with Dictionaries](./01-python-crash-course/06-dictionaries/01-working-with-dictionaries/exercises/) |
+| 06 — Dictionaries | 🚧 In Progress | [View notes](./01-python-crash-course/06-dictionaries/00-introduction.md) | [Working with Dictionaries](./01-python-crash-course/06-dictionaries/01-working-with-dictionaries/exercises/) · [Looping Through a Dictionary](./01-python-crash-course/06-dictionaries/02-looping-through-a-dictionary/exercises/) |
 
 > The table is updated as I complete each chapter.
 
@@ -85,7 +85,8 @@ python-learning/
 │   └── 06-dictionaries/
 │       ├── 00-introduction.md
 │       ├── 01_a_simple_dictionary.md + .py
-│       └── 01-working-with-dictionaries/ # intro + theory .md + code .py + exercises/
+│       ├── 01-working-with-dictionaries/ # intro + theory .md + code .py + exercises/
+│       └── 02-looping-through-a-dictionary/ # intro + theory .md + code .py + exercises/
 ├── projects/                            # My own projects (separate from the book)
 │   └── README.md
 ```

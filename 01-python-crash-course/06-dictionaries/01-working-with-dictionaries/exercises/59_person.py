@@ -4,6 +4,15 @@
 # have keys such as first_name, last_name, age, and city. Print all the
 # information stored in your dictionary.
 
-# Define un diccionario con 3 pares clave-valor.
-person = {'nombre': 'wilberth', 'apellido': 'lopez', 'city': 'managua'}
-print(person) # Imprime el diccionario.
+# Define a dictionary with 3 key-value pairs.
+person = {
+    'first_name': 'wilberth',
+    'last_name': 'lopez',
+    'age': '21',
+    'city': 'managua',
+}
+
+print(person)
+
+# Output:
+# {'first_name': 'wilberth', 'last_name': 'lopez', 'city': 'managua'}

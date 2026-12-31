@@ -9,30 +9,53 @@
 #   newline character (\n) to insert a blank line between each
 #   word-definition pair in the output.
 
+# Define a glossary with five programming terms and their meanings.
 glossary = {
-    'variable': 'Es un espacio en memoria que nos permite almacenar tipos de valores, es como una etiqueta'
-    ' a la que le podemos asignar valores. Una variable hace referencia a un valor.', 
-    'lista': 'Una lista es una colección de elementos ordenados de manera particular.',
-    'tupla': 'Una tupla es una lista inmutable, es decir es una coleccion de elementos inmutables, esto lo hace una'
-    ' estructura de datos simple a comparacion de una lista.',
-    'prueba condicional': 'Es una expresion que puede evaluarse como verdadera (True), o falsa (False).',
-    'diccionario': 'Es una coleccion de pares clave-valor, en la que cada valor esta asociado/conectado a una clave,'
-    ' permitiendonos acceder a valores mediante claves.'
-    }
+    'variable': 'It is a space in memory that allows us to store types of '
+                'values; it is like a label to which we can assign values. '
+                'A variable refers to a value.',
+    'list': 'A list is a collection of elements ordered in a particular way.',
+    'tuple': 'A tuple is an immutable list, that is, it is a collection of '
+             'immutable elements; this makes it a simple data structure '
+             'compared to a list.',
+    'conditional test': 'It is an expression that can evaluate to true '
+                        '(True) or false (False).',
+    'dictionary': 'It is a collection of key-value pairs, in which each value '
+                  'is associated/connected to a key, allowing us to access '
+                  'values through keys.',
+}
 
-print("Significados de algunos conceptos de programación")
+print("Meanings of some programming concepts")
 
 print("\nVariable:")
 print(glossary['variable'])
 
-print("\nLista:")
-print(glossary['lista'])
+print("\nList:")
+print(glossary['list'])
 
-print("\nTupla:")
-print(glossary['tupla'])
+print("\nTuple:")
+print(glossary['tuple'])
 
-print("\nPrueba condicional:")
-print(glossary['prueba condicional'])
+print("\nConditional test:")
+print(glossary['conditional test'])
 
-print("\nDiccionario:")
-print(glossary['diccionario'])
+print("\nDictionary:")
+print(glossary['dictionary'])
+
+# Output:
+# Meanings of some programming concepts
+#
+# Variable:
+# It is a space in memory that allows us to store types of values; it is like a label to which we can assign values. A variable refers to a value.
+#
+# List:
+# A list is a collection of elements ordered in a particular way.
+#
+# Tuple:
+# A tuple is an immutable list, that is, it is a collection of immutable elements; this makes it a simple data structure compared to a list.
+#
+# Conditional test:
+# It is an expression that can evaluate to true (True) or false (False).
+#
+# Dictionary:
+# It is a collection of key-value pairs, in which each value is associated/connected to a key, allowing us to access values through keys.
