@@ -245,7 +245,8 @@ python-learning/
             └── exercises/
                 ├── 62_glossary_2.py
                 ├── 63_rivers.py
-                └── 64_polling.py
+                ├── 64_polling.py
+                └── 65_sets.py
 ```
 
 ## Mandatory naming conventions
@@ -267,15 +268,18 @@ python-learning/
 ## Content rules
 
 - Use **only** chapters, topics, subtopics, concepts, and exercises the user provides. Do not invent syllabi or pre-fill future chapters.
+- Never write theory, explanations, or examples from memory of the book. Wait for the user to send the actual book text; an outline or image with only titles is not enough.
 - Relate folder and file names to the exact chapter/topic/subtopic indicated by the user.
 - Make every `.md` title and filename match the subtopic title provided by the user. When the user shares an outline, image, or raw text, check that each heading corresponds to the correct file before writing content.
 - Respect user-written solutions: preserve their logic and only adjust formatting, comments, output comments, or translation when requested or required by repository conventions.
 - Exercise files contain the prompt as comments unless the user provides a solution or explicitly asks to solve them. Do not solve official book prompts on your own.
 - Exercise numbering is global and sequential across chapters (for example, 44, 45, 46, 47). Keep the official exercise number in the top comment (for example, `# Exercise 5-1: ...` or `# Ejercicio 5-1: ...`).
+- Extra exercises authorized by the user keep the same global sequential file numbering and use the heading `# Extra Exercise: ...` in English or `# Ejercicio extra: ...` in Spanish instead of an official book number.
 - Intentional syntax-error code: leave commented or documented in `.md`, not in `.py`, so `.py` files do not break executions.
 - Code comments: brief and clear in English (`python-learning`) or Spanish (`python-learning-spanish`).
 - `.py` files may be empty placeholders if content has not been provided yet. Do not leave a `.py` with incomplete code that breaks execution.
-- Do not reference appendices, chapters, or sections from external books that do not exist in this repository. All internal references must point to files that exist in the repo. Replace mentions of "Appendix C" or similar with a direct instruction or a link to a local file.
+- Do not reference appendices, chapters, sections, or files from external books that do not exist in this repository. All internal references must point to files and topics that exist in the repo. Replace mentions of "Appendix C" or book-side helper files (for example, `favorite_languages.py`) with a direct instruction or a reference to a local file.
+- Theory and examples come first: the `.md` and `.py` files contain the explanations and runnable examples, and exercises may reference them. Before adding or keeping a reference in an exercise, search the chapter's `.md` and `.py` files to find where the concept or example is actually defined or used, then cite that exact topic/subtopic and file (for example, `01-working-with-dictionaries` / `06_a_dictionary_of_similar_objects.py`). Never reference files that do not exist in the repo.
 - Before moving or restructuring large folders, show the proposed tree and confirm. Do not block or reject user-decided changes.
 - If you rename a folder or file, update all references in `README.md` and `AGENTS.md` immediately.
 
@@ -341,6 +345,7 @@ Before considering a task complete:
 - Verify every `print()` has an exact output comment.
 - Verify each `.md` heading matches its filename and subtopic.
 - Verify naming conventions and PEP 8 rules are respected.
+- Verify references in exercises and prompts point to existing topics/files in the repo (search the `.md` and `.py` theory and examples first).
 - Verify all links in `README.md` point to files that exist.
 - Verify `README.md` and `AGENTS.md` are updated in both repos.
 - Verify English and Spanish repos have matching folder-tree shapes and equivalent files.

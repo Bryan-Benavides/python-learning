@@ -6,11 +6,17 @@
 # program again, these new words and definitions should automatically be
 # included in the output.
 
-# Define a glossary with five programming terms and their meanings.
+# Define a glossary with programming terms and their meanings.
 glossary = {
+    'string': 'A string is a series of characters.',
     'variable': 'It is a space in memory that allows us to store types of '
                 'values; it is like a label to which we can assign values. '
                 'A variable refers to a value.',
+    'constant': 'A constant is an immutable value; it is like a variable '
+                'that has a fixed, unchangeable value.',
+    'statement': 'A statement is a complete instruction that is executed to '
+                 'perform an action, such as the simple del statement and '
+                 'the compound if statement.',
     'list': 'A list is a collection of elements ordered in a particular way.',
     'tuple': 'A tuple is an immutable list, that is, it is a collection of '
              'immutable elements; this makes it a simple data structure '
@@ -20,6 +26,11 @@ glossary = {
     'dictionary': 'It is a collection of key-value pairs, in which each value '
                   'is associated/connected to a key, allowing us to access '
                   'values through keys.',
+    'loop': 'A loop in programming is a structure that allows a block of '
+            'code to be repeated several times, while a condition is met or '
+            'when going through a sequence of elements, to automate tasks '
+            'and solve problems more efficiently.',
+    'float': 'A float is a number with a decimal point.',
 }
 
 # Loop through the glossary and print each word with its meaning.
@@ -29,8 +40,17 @@ for word, definition in glossary.items():
 
 # Output:
 #
+# String:
+# A string is a series of characters.
+#
 # Variable:
 # It is a space in memory that allows us to store types of values; it is like a label to which we can assign values. A variable refers to a value.
+#
+# Constant:
+# A constant is an immutable value; it is like a variable that has a fixed, unchangeable value.
+#
+# Statement:
+# A statement is a complete instruction that is executed to perform an action, such as the simple del statement and the compound if statement.
 #
 # List:
 # A list is a collection of elements ordered in a particular way.
@@ -43,3 +63,9 @@ for word, definition in glossary.items():
 #
 # Dictionary:
 # It is a collection of key-value pairs, in which each value is associated/connected to a key, allowing us to access values through keys.
+#
+# Loop:
+# A loop in programming is a structure that allows a block of code to be repeated several times, while a condition is met or when going through a sequence of elements, to automate tasks and solve problems more efficiently.
+#
+# Float:
+# A float is a number with a decimal point.

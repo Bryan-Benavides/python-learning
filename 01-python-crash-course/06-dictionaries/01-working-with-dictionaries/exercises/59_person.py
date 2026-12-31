@@ -4,7 +4,7 @@
 # have keys such as first_name, last_name, age, and city. Print all the
 # information stored in your dictionary.
 
-# Define a dictionary with 3 key-value pairs.
+# Define a dictionary with 4 key-value pairs.
 person = {
     'first_name': 'wilberth',
     'last_name': 'lopez',
@@ -15,4 +15,4 @@ person = {
 print(person)
 
 # Output:
-# {'first_name': 'wilberth', 'last_name': 'lopez', 'city': 'managua'}
+# {'first_name': 'wilberth', 'last_name': 'lopez', 'age': '21', 'city': 'managua'}
