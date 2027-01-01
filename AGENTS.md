@@ -236,17 +236,29 @@ python-learning/
         │       ├── 59_person.py
         │       ├── 60_favorite_numbers.py
         │       └── 61_glossary.py
-        └── 02-looping-through-a-dictionary/
-            ├── 00-introduction-looping-through-a-dictionary.md
-            ├── 01_all_key_value_pairs.md + .py
-            ├── 02_all_keys.md + .py
-            ├── 03_keys_in_particular_order.md + .py
-            ├── 04_all_values.md + .py
+        ├── 02-looping-through-a-dictionary/
+        │   ├── 00-introduction-looping-through-a-dictionary.md
+        │   ├── 01_all_key_value_pairs.md + .py
+        │   ├── 02_all_keys.md + .py
+        │   ├── 03_keys_in_particular_order.md + .py
+        │   ├── 04_all_values.md + .py
+        │   └── exercises/
+        │       ├── 62_glossary_2.py
+        │       ├── 63_rivers.py
+        │       ├── 64_polling.py
+        │       └── 65_sets.py
+        └── 03-nesting/
+            ├── 00-introduction-nesting.md
+            ├── 01_a_list_of_dictionaries.md + .py
+            ├── 02_a_list_in_a_dictionary.md + .py
+            ├── 03_a_dictionary_in_a_dictionary.md + .py
             └── exercises/
-                ├── 62_glossary_2.py
-                ├── 63_rivers.py
-                ├── 64_polling.py
-                └── 65_sets.py
+                ├── 66_people.py
+                ├── 67_pets.py
+                ├── 68_favorite_places.py
+                ├── 69_favorite_numbers.py
+                ├── 70_cities.py
+                └── 71_extensions.py
 ```
 
 ## Mandatory naming conventions
@@ -300,6 +312,7 @@ python-learning/
 - Each subtopic normally has a theory file and an executable example file with the same base name: `NN_topic.md` + `NN_topic.py`.
 - The `.md` file contains the explanation, concepts, and code snippets with output.
 - The `.py` file contains documented runnable code with brief comments and exact output comments.
+- Whenever the theory mentions a possible refinement, alternative, or extension as an example (for example, "we could include an if statement..."), implement it as an additional runnable example in the corresponding `.py` file.
 - If a subtopic is very short, a single `.py` file is enough only when no separate theory file is needed.
 - Standalone examples at chapter root follow the same `.md + .py` pattern.
 
