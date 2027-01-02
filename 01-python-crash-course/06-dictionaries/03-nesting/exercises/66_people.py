@@ -4,7 +4,6 @@
 # dictionaries in a list called people. Loop through your list of people. As
 # you loop through the list, print everything you know about each person.
 
-# Define a dictionary with 4 key-value pairs.
 person_0 = {
     'first_name': 'wilberth',
     'last_name': 'lopez',
@@ -29,4 +28,7 @@ person_2 = {
 people = [person_0, person_1, person_2]
 
 for person in people:
-    print(person)
+    print(f"Su primer nombre es: {person['first_name'].title()}.")
+    print(f"Su apellido es: {person['last_name'].title()}.")
+    print(f"Tiene una edad de: {person['age']} años.")
+    print(f"Vive en la ciudad de: {person['city'].title()}\n")
